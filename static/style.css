@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+    background-color: #f9f9f9;
+}
+
+h1 {
+    color: #2d6a4f;
+}
+
+form {
+    background: #e9ecef;
+    padding: 20px;
+    border-radius: 10px;
+    width: 600px;
+    margin-bottom: 30px;
+}
+
+textarea {
+    width: 100%;
+    font-family: Courier, monospace;
+}
+
+button {
+    background: #40916c;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+pre {
+    background: #fff;
+    padding: 10px;
+    border-radius: 5px;
+    font-family: Courier, monospace;
+    border: 1px solid #ccc;
+}
